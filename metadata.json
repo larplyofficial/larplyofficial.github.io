@@ -1,0 +1,6 @@
+{
+  "name": "Larply — Your Calm Study Workspace",
+  "description": "One offline-first study workspace for your radial Task Dial, visual sticky notes, organized notebooks, exam timetable, and built-in focus timer. Available on Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
