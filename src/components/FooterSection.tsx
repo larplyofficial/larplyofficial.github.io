@@ -4,11 +4,10 @@ import { FadeIn } from './FadeIn';
 import { LarplyMascot, LarplyWordmark } from './LarplyBrand';
 import { Magnet } from './Magnet';
 
-interface FooterSectionProps {
-  onOpenDownload: () => void;
-}
+const LARPLY_APK_URL =
+  'https://github.com/larplyofficial/Larply/releases/download/v1.0.0/larply.apk';
 
-export function FooterSection({ onOpenDownload }: FooterSectionProps) {
+export function FooterSection() {
   return (
     <footer
       id="download"
@@ -60,9 +59,14 @@ export function FooterSection({ onOpenDownload }: FooterSectionProps) {
             </p>
 
             <div className="pt-2 flex flex-col items-center lg:items-start gap-2.5">
-              <DownloadButton onClick={onOpenDownload} label="Download Now" />
+              <DownloadButton
+                href={LARPLY_APK_URL}
+                rel="noopener noreferrer"
+                download="larply.apk"
+                label="Download Now"
+              />
               <span className="text-sm text-[#D7E2EA]/60">
-                Available on Android · Direct APK install
+                Available on Android · v1.0.0 APK
               </span>
             </div>
           </FadeIn>

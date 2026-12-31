@@ -3,6 +3,9 @@ import type { ReactNode } from 'react';
 interface DownloadButtonProps {
   onClick?: () => void;
   href?: string;
+  target?: string;
+  rel?: string;
+  download?: string;
   label?: string;
   className?: string;
 }
@@ -10,6 +13,9 @@ interface DownloadButtonProps {
 export function DownloadButton({
   onClick,
   href,
+  target,
+  rel,
+  download,
   label = 'Download Now',
   className = '',
 }: DownloadButtonProps) {
@@ -17,7 +23,14 @@ export function DownloadButton({
 
   if (href) {
     return (
-      <a href={href} onClick={onClick} className={classes}>
+      <a
+        href={href}
+        target={target}
+        rel={rel}
+        download={download}
+        onClick={onClick}
+        className={classes}
+      >
         {label}
       </a>
     );
